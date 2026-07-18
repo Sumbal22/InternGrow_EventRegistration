@@ -107,7 +107,7 @@ InternGrow_EventRegistration/
 ### Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/Sumbal22/InternGrow_EventRegistration>
 ```
 
 ### Install dependencies
@@ -133,7 +133,7 @@ node index.js
 
 ---
 
-## ✅ Project Workflow
+## Project Workflow
 
 1. Create an Event
 2. Register for an Event
@@ -144,10 +144,11 @@ node index.js
 ---
 
 
-## 👩‍💻 Developer
+## Developer
 
 **Sumbal Farhad**
 
 Backend Development Intern @InternGrow
-Email: sumbalkhaan314@gmail.com
-LinkedIn: www.linkedin.com/in/sumbal-farhad-288039307
+Email: [sumbalkhaan314@gmail.com]
+
+LinkedIn: [www.linkedin.com/in/sumbal-farhad-288039307] 
